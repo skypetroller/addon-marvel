@@ -1256,7 +1256,7 @@
     "id": "tt0800369",
     "type": "movie",
     "name": "Thor",
-    "logo": "https://image.tmdb.org/t/p/original/mhWN03HN4j9nSkomzDKZyl6xVuq.png",
+    "logo": "https://image.tmdb.org/t/p/original/jE6T4AD9ZmMdaAsW2K2CsQamxqb.png",
     "poster": "https://image.tmdb.org/t/p/w500/prSfAi1xGrhLQNxVSUFh61xQ4Qy.jpg",
     "description": "Against his father Odin's will, The Mighty Thor - a powerful but arrogant warrior god - recklessly reignites an ancient war. Thor is cast down to Earth and forced to live among humans as punishment. Once here, Thor learns what it takes to be a true hero when the most dangerous villain of his world sends the darkest forces of Asgard to invade Earth.",
     "releaseInfo": "2011",
@@ -1269,7 +1269,7 @@
     ],
     "tmdbId": 10195,
     "trailer": "uHBnrJowBZE",
-    "updatedAt": "2026-10-26"
+    "updatedAt": "2026-12-07"
   },
   "tt0803093": {
     "id": "tt0803093",
@@ -2446,11 +2446,11 @@
     "id": "tt16360004",
     "type": "movie",
     "name": "Spider-Man: Beyond the Spider-Verse",
-    "logo": "https://image.tmdb.org/t/p/original/y8LdD6plpsiO9CowKWPb5p4CikW.png",
+    "logo": "https://image.tmdb.org/t/p/original/rs2hqSyh0lrXIYWM7dMHlDrNKAF.png",
     "poster": "https://image.tmdb.org/t/p/w500/rZ4arzyaDyI8l9Y7VIPPsDGARwh.jpg",
-    "description": "Hunted by Miguel O'Hara's Spider Society and betrayed by his friends, Miles finds himself in the darkest corners of the Spider-Verse in search of a way home. Knowing that his family has been not only fractured but endangered by his calling, it's a race against the clock for Miles to travel across the wildest reaches of time and space to fight for and reunite everything he holds most dear.",
+    "description": "Hunted by Miguel O'Hara's Spider Society and uncertain whether he can trust the friends who once stood beside him, Miles finds himself trapped in a universe where he comes face-to-face with the Prowler - an alternate version of himself who never became Spider-Man. With his father's life at stake, Miles has to find his way home and fight to change a future he refuses to believe is already written.",
     "releaseInfo": "2027",
-    "releaseDate": "2027-06-16",
+    "releaseDate": "2026-06-18",
     "imdbRating": "N/A",
     "genres": [
       "Animation",
@@ -2459,8 +2459,8 @@
       "Science Fiction"
     ],
     "tmdbId": 911916,
-    "trailer": null,
-    "updatedAt": "2026-12-04"
+    "trailer": "pDFKv81BxFU",
+    "updatedAt": "2026-12-07"
   },
   "tt16366836": {
     "id": "tt16366836",
@@ -3100,7 +3100,7 @@
     "description": "A live-action, recurring skit on the PBS children's television series The Electric Company. Episodes featured the Marvel Comics character Spider-Man, provided to the Children's Television Workshop free of charge, and was played by puppeteer and dancer Danny Seagren.\n\nStories involved the masked superhero foiling mischievous characters who were involved in petty criminal activities. The cast of The Electric Company played the roles of the various characters in each story, with another serving as narrator. In many of these sketches, viewers were addressed as \"true believers.\"\n\nUnlike other live-action and cartoon productions of Spider-Man, this version of the web-slinging hero did not speak out loud, instead communicating only with word balloons, in order to encourage young viewers to practice their reading skills because he was drawn without a mouth. He also never appeared out of his costume as Peter Parker and, given the series' budget limitations, used his web-shooters sparingly.",
     "releaseInfo": "1974",
     "releaseDate": "1974-10-21",
-    "imdbRating": "N/A",
+    "imdbRating": "5.0",
     "genres": [
       "Short",
       "Action",
@@ -3108,7 +3108,7 @@
     ],
     "tmdbId": 15178,
     "trailer": null,
-    "updatedAt": "2026-10-26"
+    "updatedAt": "2026-12-07"
   },
   "tt2802144": {
     "id": "tt2802144",
@@ -3439,7 +3439,7 @@
     "id": "tt3501632",
     "type": "movie",
     "name": "Thor: Ragnarok",
-    "logo": "https://image.tmdb.org/t/p/original/qmlvTIqxZMb4ED9WB91UuwRSGw.png",
+    "logo": "https://image.tmdb.org/t/p/original/28oCTU4qYtmoyHxiBeiKCgMkw8S.png",
     "poster": "https://image.tmdb.org/t/p/original/8hnNdUFlUkjPWxKDyiE4Kn8h7Q5.jpg",
     "description": "Thor is imprisoned on the other side of the universe and finds himself in a race against time to get back to Asgard to stop Ragnarok, the destruction of his home-world and the end of Asgardian civilization, at the hands of a powerful new threat, the ruthless Hela.",
     "releaseInfo": "2017",
@@ -3453,7 +3453,7 @@
     ],
     "tmdbId": 284053,
     "trailer": "ue80QwXMRHg",
-    "updatedAt": "2026-10-26"
+    "updatedAt": "2026-12-07"
   },
   "tt3591568": {
     "id": "tt3591568",
