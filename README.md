@@ -15,7 +15,7 @@ A self-hosted fork of [joaogonp/addon-marvel](https://github.com/joaogonp/addon-
 - **Curated MCU orders** — chronological and release-order rows for movies and series, alongside the broader Marvel library.
 - **Coming Soon** — announced titles with a confirmed future release date.
 - **New Releases** — everything added to the library in the last 120 days, split into movie and series rows.
-- **Search, genre filters and paging** — every catalog ships a search box, a genre dropdown and infinite scrolling.
+- **Genre filters and paging** — every catalog ships a genre dropdown and infinite scrolling.
 - **Trailers** — YouTube trailer links are stored with the data and surfaced by Stremio.
 - **RPDB support (optional)** — show ratings on posters by adding your [RatingPosterDB](https://ratingposterdb.com) API key on the configure page.
 - **Data quality guard** — CI refuses to commit degraded data (counting drops, missing posters, overviews or ratings after a quota hiccup), and failures open a GitHub issue automatically.
@@ -149,7 +149,7 @@ The commit message lists the new titles. Successful runs close any open "Data up
 | --- | --- |
 | `/manifest.json` | Full addon manifest (all catalogs); canonical install URL |
 | `/catalog/<ids>/manifest.json` | Manifest limited to selected catalogs |
-| `/catalog/<type>/<id>.json` | Catalog data (also accepts `/search=x&genre=y&skip=100` extras) |
+| `/catalog/<type>/<id>.json` | Catalog data (also accepts `/genre=y&skip=100` extras) |
 | `/rpdb/<key>/manifest.json` | Manifest with RPDB posters |
 | `/configure` | Configuration page |
 | `/api/catalogs` | Catalog list with live item counts |

@@ -341,11 +341,12 @@ function getCatalogExtras(id) {
     });
     genres = [...seen].sort((a, b) => a.localeCompare(b));
   } catch (err) {
-    // Unknown/bad source: still expose search and paging.
+    // Unknown/bad source: still expose paging.
   }
 
-  const extras = [{ name: 'search' }, { name: 'skip' }];
-  if (genres.length) extras.splice(1, 0, { name: 'genre', options: genres });
+  const extras = [];
+  if (genres.length) extras.push({ name: 'genre', options: genres });
+  extras.push({ name: 'skip' });
   catalogExtrasCache[id] = extras;
   return extras;
 }
