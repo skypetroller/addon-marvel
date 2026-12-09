@@ -537,7 +537,7 @@ export default [
     "poster": "https://image.tmdb.org/t/p/original/6j60tGRAjBmWRPTOEwhW6oRbPMP.jpg"
   },
   {
-    "title": "The Fantastic: Four First Steps",
+    "title": "The Fantastic Four: First Steps",
     "type": "movie",
     "imdbId": "tt10676052",
     "releaseYear": "2025",
@@ -551,5 +551,13 @@ export default [
     "releaseYear": "2026",
     "poster": "https://image.tmdb.org/t/p/original/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
     "id": "marvel_tt21357150"
+  },
+  {
+    "title": "X-Men",
+    "type": "movie",
+    "imdbId": "tt29347085",
+    "releaseYear": "2028",
+    "poster": "https://image.tmdb.org/t/p/w500/jSn3jOzI91dOx4aVdfMrirWXH6R.jpg",
+    "id": "marvel_tt29347085"
   }
 ];

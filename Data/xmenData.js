@@ -118,5 +118,14 @@ export default [
       "id": "marvel_tt6263850",
       "releaseYear": "2024",
       "poster": "https://image.tmdb.org/t/p/w500/8cdWjvZQUExUUTzyp4t6EDMubfO.jpg"
+    },
+    {
+      "title": "X-Men",
+      "type": "movie",
+      "imdbId": "tt29347085",
+      "id": "marvel_tt29347085",
+      "releaseYear": "2028",
+      "releaseDate": "2028-05-04",
+      "poster": "https://image.tmdb.org/t/p/w500/jSn3jOzI91dOx4aVdfMrirWXH6R.jpg"
     }
   ];

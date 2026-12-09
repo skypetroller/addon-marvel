@@ -3149,6 +3149,25 @@
     "trailer": "nsTMauyViHI",
     "updatedAt": "2026-10-26"
   },
+  "tt29347085": {
+    "id": "tt29347085",
+    "type": "movie",
+    "name": "Untitled X-Men Film",
+    "logo": "https://image.tmdb.org/t/p/original/nb0TIJ4WRJNboBzUFQKL7vP7ypm.png",
+    "poster": "https://image.tmdb.org/t/p/w500/jSn3jOzI91dOx4aVdfMrirWXH6R.jpg",
+    "description": "A film set in the Marvel Cinematic Universe (MCU) based on the Marvel Comics team. Plot TBA.",
+    "releaseInfo": "2028",
+    "releaseDate": "2028-05-04",
+    "imdbRating": "N/A",
+    "genres": [
+      "Science Fiction",
+      "Action",
+      "Adventure"
+    ],
+    "tmdbId": 1293690,
+    "trailer": null,
+    "updatedAt": "2026-12-09"
+  },
   "tt2949494": {
     "id": "tt2949494",
     "type": "movie",

@@ -505,7 +505,7 @@ export default [
     "ratings": []
   },
   {
-    "title": "The Fantastic: Four First Steps",
+    "title": "The Fantastic Four: First Steps",
     "type": "movie",
     "imdbId": "tt10676052",
     "releaseYear": "2025",
@@ -552,6 +552,15 @@ export default [
     "releaseYear": "2027",
     "poster": "https://image.tmdb.org/t/p/w500/f0YBuh4hyiAheXhh4JnJWoKi9g5.jpg",
     "id": "marvel_tt21361444"
+  },
+  {
+    "title": "X-Men",
+    "type": "movie",
+    "imdbId": "tt29347085",
+    "id": "marvel_tt29347085",
+    "releaseYear": "2028",
+    "releaseDate": "2028-05-04",
+    "poster": "https://image.tmdb.org/t/p/w500/jSn3jOzI91dOx4aVdfMrirWXH6R.jpg"
   },
   {
     "title": "Armor Wars",
