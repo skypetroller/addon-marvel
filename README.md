@@ -14,6 +14,7 @@ A self-hosted fork of [joaogonp/addon-marvel](https://github.com/joaogonp/addon-
 - **Automatic updates** — GitHub Actions discovers new Marvel releases, refreshes metadata, guards against degraded data, and bumps the manifest version twice a week (Mondays and Thursdays).
 - **Curated MCU orders** — chronological and release-order rows for movies and series, alongside the broader Marvel library.
 - **Coming Soon** — announced titles with a confirmed future release date.
+- **New Releases** — Marvel movies that have released in the last 120 days.
 - **Genre filters and paging** — every catalog ships a genre dropdown and infinite scrolling.
 - **Trailers** — YouTube trailer links are stored with the data and surfaced by Stremio.
 - **RPDB support (optional)** — show ratings on posters by adding your [RatingPosterDB](https://ratingposterdb.com) API key on the configure page.
@@ -28,6 +29,7 @@ A self-hosted fork of [joaogonp/addon-marvel](https://github.com/joaogonp/addon-
 | Catalog | ID | Contents |
 | --- | --- | --- |
 | Coming Soon | `marvel-upcoming` | Announced titles with a confirmed future release date |
+| New Releases | `marvel-new-movies` | Marvel movies released in the last 120 days |
 | MCU Chronologically Ordered (Movies) | `marvel-mcu-movies` | MCU films in story order |
 | MCU Chronologically Ordered (Series) | `marvel-mcu-series` | MCU shows in story order |
 | MCU Release Order (Movies) | `release-order-movies` | MCU films by release date |
@@ -40,7 +42,7 @@ A self-hosted fork of [joaogonp/addon-marvel](https://github.com/joaogonp/addon-
 
 Lists that contain both movies and series are exposed as `-movies` and `-series` catalog variants. Stremio only renders the standard `movie` and `series` types reliably, so this keeps every row visible on the Board, Discover and Android TV. Old custom install links that use a base ID (for example `marvel-mcu`) still work and expand to both variants.
 
-The MCU chronological and release-order lists are curated. The updater adds new titles to Movies / Series / Animations; hand-placed MCU ordering stays manual.
+The MCU chronological and release-order lists are curated. The updater adds new titles to Movies / Series / Animations and surfaces recently released movies in New Releases; hand-placed MCU ordering stays manual.
 
 ---
 

@@ -136,6 +136,14 @@ const CATALOG_DEFS = [
     type: 'movie',
   },
   {
+    id: 'marvel-new-movies',
+    name: 'New Releases',
+    category: 'Timeline',
+    description: 'Marvel movies released in the last 120 days',
+    icon: 'star',
+    type: 'movie',
+  },
+  {
     id: 'marvel-mcu',
     name: 'MCU Chronologically Ordered',
     category: 'Timeline',
@@ -219,6 +227,27 @@ function releaseDateFor(item) {
   return item.releaseDate || cached?.releaseDate || null;
 }
 
+function newMovieReleaseSource() {
+  const cutoff = Date.now() - 120 * 24 * 60 * 60 * 1000;
+  const today = new Date().toISOString().slice(0, 10);
+  const seen = new Set();
+  return ALL_ITEMS.filter((item) => {
+    if (normalizeType(item.type) !== 'movie') return false;
+    const releaseDate = releaseDateFor(item);
+    // Only titles that have actually released within the last 120 days.
+    if (!releaseDate || releaseDate > today) return false;
+    if (new Date(releaseDate).getTime() < cutoff) return false;
+    const lookupId = lookupIdFor(item);
+    if (seen.has(lookupId)) return false;
+    seen.add(lookupId);
+    return true;
+  }).sort((a, b) => {
+    const da = releaseDateFor(a) || '';
+    const db = releaseDateFor(b) || '';
+    return db.localeCompare(da) || String(a.title).localeCompare(String(b.title));
+  });
+}
+
 function upcomingSource() {
   const today = new Date().toISOString().slice(0, 10);
   return ALL_ITEMS.filter((item) => {
@@ -232,6 +261,7 @@ function upcomingSource() {
 }
 
 const DYNAMIC_SOURCES = {
+  'marvel-new-movies': newMovieReleaseSource,
   'marvel-upcoming': upcomingSource,
 };
 
