@@ -3,7 +3,7 @@
  * Discovers new Marvel releases via TMDB and appends them to the catalog files.
  *
  * Additive only: existing entries are never modified or removed. New titles land
- * in Movies / Series / Animations and are surfaced by the "New Releases" catalog.
+ * in Movies / Series / Animations.
  * The hand-curated MCU chronological/release-order catalogs stay manual.
  *
  * Run weekly by .github/workflows/update-data.yml.

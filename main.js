@@ -136,14 +136,6 @@ const CATALOG_DEFS = [
     type: 'movie',
   },
   {
-    id: 'marvel-new',
-    name: 'New Releases',
-    category: 'Timeline',
-    description: 'Marvel titles released or added in the last 120 days',
-    icon: 'star',
-    type: 'movie',
-  },
-  {
     id: 'marvel-mcu',
     name: 'MCU Chronologically Ordered',
     category: 'Timeline',
@@ -227,33 +219,6 @@ function releaseDateFor(item) {
   return item.releaseDate || cached?.releaseDate || null;
 }
 
-function newReleaseSource() {
-  const cutoff = Date.now() - 120 * 24 * 60 * 60 * 1000;
-  const today = new Date().toISOString().slice(0, 10);
-  const seen = new Set();
-  return ALL_ITEMS.filter((item) => {
-    const releaseDate = releaseDateFor(item);
-    // Newly discovered titles use addedAt (even if they are still upcoming);
-    // the initial backfill only counts titles that have already been released.
-    const added =
-      item.addedAt ||
-      (releaseDate && releaseDate <= today ? releaseDate : null);
-    if (!added) return false;
-    if (new Date(added).getTime() < cutoff) return false;
-    const lookupId = lookupIdFor(item);
-    if (seen.has(lookupId)) return false;
-    seen.add(lookupId);
-    return true;
-  }).sort((a, b) => {
-    const da = new Date(a.addedAt || releaseDateFor(a) || 0);
-    const db = new Date(b.addedAt || releaseDateFor(b) || 0);
-    if (db - da !== 0) return db - da;
-    return String(b.releaseDate || b.releaseYear || '').localeCompare(
-      String(a.releaseDate || a.releaseYear || '')
-    );
-  });
-}
-
 function upcomingSource() {
   const today = new Date().toISOString().slice(0, 10);
   return ALL_ITEMS.filter((item) => {
@@ -267,7 +232,6 @@ function upcomingSource() {
 }
 
 const DYNAMIC_SOURCES = {
-  'marvel-new': newReleaseSource,
   'marvel-upcoming': upcomingSource,
 };
 
