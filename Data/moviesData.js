@@ -936,33 +936,6 @@ export default [
     "poster": "https://image.tmdb.org/t/p/w500/f0YBuh4hyiAheXhh4JnJWoKi9g5.jpg"
   },
   {
-    "tmdbId": 1293690,
-    "title": "X-Men",
-    "type": "movie",
-    "imdbId": "tt29347085",
-    "id": "marvel_tt29347085",
-    "releaseYear": "2028",
-    "releaseDate": "2028-05-04",
-    "poster": "https://image.tmdb.org/t/p/w500/jSn3jOzI91dOx4aVdfMrirWXH6R.jpg",
-    "overview": "A film set in the Marvel Cinematic Universe (MCU) based on the Marvel Comics team. Plot TBA.",
-    "genres": [
-      {
-        "id": 878,
-        "name": "Science Fiction"
-      },
-      {
-        "id": 28,
-        "name": "Action"
-      },
-      {
-        "id": 12,
-        "name": "Adventure"
-      }
-    ],
-    "addedAt": "2026-12-09",
-    "discovered": true
-  },
-  {
     "title": "Black Panther 3",
     "type": "movie",
     "imdbId": "tt37884905",
@@ -987,6 +960,33 @@ export default [
       }
     ],
     "addedAt": "2026-10-26",
+    "discovered": true
+  },
+  {
+    "tmdbId": 1293690,
+    "title": "X-Men",
+    "type": "movie",
+    "imdbId": "tt29347085",
+    "id": "marvel_tt29347085",
+    "releaseYear": "2028",
+    "releaseDate": "2028-05-04",
+    "poster": "https://image.tmdb.org/t/p/w500/jSn3jOzI91dOx4aVdfMrirWXH6R.jpg",
+    "overview": "A film set in the Marvel Cinematic Universe (MCU) based on the Marvel Comics team. Plot TBA.",
+    "genres": [
+      {
+        "id": 878,
+        "name": "Science Fiction"
+      },
+      {
+        "id": 28,
+        "name": "Action"
+      },
+      {
+        "id": 12,
+        "name": "Adventure"
+      }
+    ],
+    "addedAt": "2026-12-09",
     "discovered": true
   },
   {
