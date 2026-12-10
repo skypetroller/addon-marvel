@@ -129,11 +129,19 @@ app.use((req, res, next) => {
 const CATALOG_DEFS = [
   {
     id: 'marvel-upcoming',
-    name: 'Coming Soon',
+    name: 'Coming Soon (Movies)',
     category: 'Timeline',
-    description: 'Announced Marvel titles with a confirmed future release date',
+    description: 'Announced Marvel movies with a future release date or year',
     icon: 'clock',
     type: 'movie',
+  },
+  {
+    id: 'marvel-upcoming-series',
+    name: 'Coming Soon (Series)',
+    category: 'Timeline',
+    description: 'Announced Marvel series with a future release date or year',
+    icon: 'clock',
+    type: 'series',
   },
   {
     id: 'marvel-new-movies',
@@ -264,14 +272,18 @@ function newSeriesReleaseSource() {
   return recentReleaseSource('series');
 }
 
-function upcomingSource() {
+function upcomingSource(type) {
   const today = new Date().toISOString().slice(0, 10);
+  const currentYear = new Date().getFullYear();
   return ALL_ITEMS.filter((item) => {
+    if (normalizeType(item.type) !== type) return false;
     const releaseDate = releaseDateFor(item);
-    return releaseDate && releaseDate > today;
+    // Prefer the full release date; fall back to a future year.
+    if (releaseDate) return releaseDate > today;
+    return (parseInt(item.releaseYear, 10) || 0) > currentYear;
   }).sort((a, b) => {
-    const da = releaseDateFor(a) || '9999-12-31';
-    const db = releaseDateFor(b) || '9999-12-31';
+    const da = releaseDateFor(a) || `${a.releaseYear || '9999'}-12-31`;
+    const db = releaseDateFor(b) || `${b.releaseYear || '9999'}-12-31`;
     return da.localeCompare(db) || String(a.title).localeCompare(String(b.title));
   });
 }
@@ -279,7 +291,8 @@ function upcomingSource() {
 const DYNAMIC_SOURCES = {
   'marvel-new-movies': newMovieReleaseSource,
   'marvel-new-series': newSeriesReleaseSource,
-  'marvel-upcoming': upcomingSource,
+  'marvel-upcoming': () => upcomingSource('movie'),
+  'marvel-upcoming-series': () => upcomingSource('series'),
 };
 
 function resolveCatalogSource(id) {

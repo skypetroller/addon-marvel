@@ -13,7 +13,7 @@ A self-hosted fork of [joaogonp/addon-marvel](https://github.com/joaogonp/addon-
 
 - **Automatic updates** — GitHub Actions discovers new Marvel releases, refreshes metadata, guards against degraded data, and bumps the manifest version twice a week (Mondays and Thursdays).
 - **Curated MCU orders** — chronological and release-order rows for movies and series, alongside the broader Marvel library.
-- **Coming Soon** — announced titles with a confirmed future release date.
+- **Coming Soon** — announced movies and series with a future release date or year.
 - **New Releases** — Marvel movies and series that have released in the last 120 days.
 - **Genre filters and paging** — every catalog ships a genre dropdown and infinite scrolling.
 - **Trailers** — YouTube trailer links are stored with the data and surfaced by Stremio.
@@ -28,7 +28,8 @@ A self-hosted fork of [joaogonp/addon-marvel](https://github.com/joaogonp/addon-
 
 | Catalog | ID | Contents |
 | --- | --- | --- |
-| Coming Soon | `marvel-upcoming` | Announced titles with a confirmed future release date |
+| Coming Soon (Movies) | `marvel-upcoming` | Announced movies with a future release date or year |
+| Coming Soon (Series) | `marvel-upcoming-series` | Announced series with a future release date or year |
 | New Releases (Movies) | `marvel-new-movies` | Marvel movies released in the last 120 days |
 | New Releases (Series) | `marvel-new-series` | Marvel series released in the last 120 days |
 | MCU Chronologically Ordered (Movies) | `marvel-mcu-movies` | MCU films in story order |
