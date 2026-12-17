@@ -1662,7 +1662,7 @@
     "id": "tt10872600",
     "type": "movie",
     "name": "Spider-Man: No Way Home",
-    "logo": "https://image.tmdb.org/t/p/original/9xjIoK8eGVvMdiqwUQbEBUeh9Ej.png",
+    "logo": "https://image.tmdb.org/t/p/original/dEFxlY8tBr3MfcofIJKzqQKVe6B.png",
     "poster": "https://image.tmdb.org/t/p/w500/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg",
     "description": "Peter Parker is unmasked and no longer able to separate his normal life from the high-stakes of being a super-hero. When he asks for help from Doctor Strange the stakes become even more dangerous, forcing him to discover what it truly means to be Spider-Man.",
     "releaseInfo": "2021",
@@ -1675,7 +1675,7 @@
     ],
     "tmdbId": 634649,
     "trailer": "1mTjfMFyPi8",
-    "updatedAt": "2026-10-26"
+    "updatedAt": "2026-12-17"
   },
   "tt10954600": {
     "id": "tt10954600",
@@ -2815,8 +2815,8 @@
     "poster": "https://image.tmdb.org/t/p/original/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
     "description": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
     "releaseInfo": "2026",
-    "releaseDate": "2026-12-15",
-    "imdbRating": "7.7",
+    "releaseDate": "2026-12-16",
+    "imdbRating": "6.8",
     "genres": [
       "Science Fiction",
       "Action",
@@ -2824,7 +2824,7 @@
     ],
     "tmdbId": 1003596,
     "trailer": "Wb8Tq_HD4E8",
-    "updatedAt": "2026-12-15"
+    "updatedAt": "2026-12-17"
   },
   "tt21361444": {
     "id": "tt21361444",
@@ -3486,12 +3486,11 @@
     "imdbRating": "7.2",
     "genres": [
       "Documentary",
-      "TV Movie",
-      "Fantasy"
+      "TV Movie"
     ],
     "tmdbId": 259910,
     "trailer": null,
-    "updatedAt": "2026-10-26"
+    "updatedAt": "2026-12-17"
   },
   "tt36042156": {
     "id": "tt36042156",
