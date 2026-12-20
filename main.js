@@ -32,10 +32,9 @@ const manifestTemplate = JSON.parse(
   fs.readFileSync(path.join(__dirname, 'manifest.json'), 'utf-8')
 );
 
-// Stremio caches catalog state per top-level manifest ID (see stremio-bugs
-// #2806). A bumped version or catalog ID is not enough to clear it, so the
-// addon uses a fresh ID to force clients to treat it as a new addon.
-const ADDON_ID = 'com.skypetroller.marveluniverse.v2';
+// Keep this ID stable across data releases. The updater bumps the manifest
+// version; changing the ID makes Stremio treat the addon as a separate install.
+const ADDON_ID = manifestTemplate.id;
 
 // Pre-built by scripts/buildMetadata.js. Read once at startup so normal
 // catalog requests never touch TMDB or OMDb.

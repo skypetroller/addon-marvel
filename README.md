@@ -60,6 +60,8 @@ https://addon-marvel-a6rd.onrender.com/manifest.json
 
 This is the canonical install URL. Stremio pins each addon record to the exact URL it was installed from, so use this URL for new installs.
 
+Automatic data updates keep this URL and the addon's manifest ID unchanged; only the manifest version is bumped. An existing installation should update in place, so you should not need to reinstall after an update. Avoid changing the install URL or addon ID between releases.
+
 ### Custom catalog configuration
 
 1. Visit the configuration page: https://addon-marvel-a6rd.onrender.com/configure
